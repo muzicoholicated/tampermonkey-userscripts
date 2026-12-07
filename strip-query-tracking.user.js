@@ -16,24 +16,28 @@
 
 	// Exact param names to remove
 	const EXACT_PARAMS = [
-		'~ad_id',
-		'~ad_name',
 		'ad_id',
 		'bcndyn',
 		'campaign_id',
 		'fad_id',
 		'fbclid',
 		'http_ref',
+  'hpir',
 		'js_challenge',
 		'share_id',
+  'slof',
+  'solution',
 		'xmt',
+  'Audience',
 	];
 
 	// Prefixes to match (any param starting with these gets removed)
 	const PREFIX_PARAMS = [
+  '~ad_',
+  '~campaign',
 		'tw_',
 		'utm_',
-		'jsc_'
+		'jsc_',
 	];
 
 	function shouldRemove(paramName) {
